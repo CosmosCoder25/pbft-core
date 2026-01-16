@@ -1,0 +1,29 @@
+{
+  "node_id": "node2",
+  "port": "8080",
+  "priv_key": "2a2f3e58d4e4e44fd5da373798f609a466e842ae91660ff26df4eb70248142d49fd1a1dac762c4ad52c30a89dcf49aa22d1fb390b0504a9cec6f61df4aa73dc3",
+  "pub_key": "",
+  "peers": [
+    {
+      "id": "node0",
+      "uri": "http://node0:8080",
+      "pub_key": "e047d48239612bc39bb25b7a03322823acee6cdedb08dcbc1ff4bc5c14c330cf"
+    },
+    {
+      "id": "node1",
+      "uri": "http://node1:8080",
+      "pub_key": "def2712b4b44f340db119ec67213d4d0cfa6b8c3a9e8fecab47b6145f0333360"
+    },
+    {
+      "id": "node2",
+      "uri": "http://node2:8080",
+      "pub_key": "9fd1a1dac762c4ad52c30a89dcf49aa22d1fb390b0504a9cec6f61df4aa73dc3"
+    },
+    {
+      "id": "node3",
+      "uri": "http://node3:8080",
+      "pub_key": "42459482ce8b493fb1809e1997580282233a43ad98a255292bd04be229a49b71"
+    }
+  ],
+  "storage_dir": "/data/node2"
+}

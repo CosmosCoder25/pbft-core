@@ -1,0 +1,50 @@
+version: '3'
+
+services:
+  node0:
+    build: .
+    volumes:
+      - ./config/node0.json:/app/config.json
+      - ./data/node0:/app/data/node0
+    command: ["-config", "/app/config.json"]
+    ports:
+      - "8080:8080"
+    networks:
+      - pbft-net
+
+  node1:
+    build: .
+    volumes:
+      - ./config/node1.json:/app/config.json
+      - ./data/node1:/app/data/node1
+    command: ["-config", "/app/config.json"]
+    ports:
+      - "8081:8081"
+    networks:
+      - pbft-net
+
+  node2:
+    build: .
+    volumes:
+      - ./config/node2.json:/app/config.json
+      - ./data/node2:/app/data/node2
+    command: ["-config", "/app/config.json"]
+    ports:
+      - "8082:8082"
+    networks:
+      - pbft-net
+
+  node3:
+    build: .
+    volumes:
+      - ./config/node3.json:/app/config.json
+      - ./data/node3:/app/data/node3
+    command: ["-config", "/app/config.json"]
+    ports:
+      - "8083:8083"
+    networks:
+      - pbft-net
+
+networks:
+  pbft-net:
+    driver: bridge

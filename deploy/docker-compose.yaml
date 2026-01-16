@@ -1,0 +1,62 @@
+version: '3.8'
+
+services:
+  node0:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    container_name: node0
+    command: ["-config", "/config/node0.json"]
+    volumes:
+      - ./configs/node0.json:/config/node0.json
+      - ./storage/node0:/data/node0
+    ports:
+      - "9000:8080"
+    networks:
+      - pbft-net
+
+  node1:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    container_name: node1
+    command: ["-config", "/config/node1.json"]
+    volumes:
+      - ./configs/node1.json:/config/node1.json
+      - ./storage/node1:/data/node1
+    ports:
+      - "9001:8080"
+    networks:
+      - pbft-net
+
+  node2:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    container_name: node2
+    command: ["-config", "/config/node2.json"]
+    volumes:
+      - ./configs/node2.json:/config/node2.json
+      - ./storage/node2:/data/node2
+    ports:
+      - "9002:8080"
+    networks:
+      - pbft-net
+
+  node3:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    container_name: node3
+    command: ["-config", "/config/node3.json"]
+    volumes:
+      - ./configs/node3.json:/config/node3.json
+      - ./storage/node3:/data/node3
+    ports:
+      - "9003:8080"
+    networks:
+      - pbft-net
+
+networks:
+  pbft-net:
+    driver: bridge
